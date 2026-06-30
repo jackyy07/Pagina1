@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica Box Model</title>
+    <style>
+        /*Identificar secciones modificas*/
+        /*Generales*/
+        *{
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            color: rgb(17, 11, 4);
+        }
+        /*Fondos*/
+        body{
+            background-color: rgb(131, 166, 211);
+            margin: 0; /*Elimina el margen*/
+        }
+        h1{
+               background-color: rgb(127, 204, 255);
+               margin:0 auto;
+               padding: 10px 20 px;
+               border: 10px solid rgb(38, 0, 255);
+        }
+        .contenedor-principal{
+            background-color: rgb(221, 243, 170);
+            margin:0 1% 0 10%; /*Top, right, bottom y left*/
+        }
+        /*Ediciones*/
+        h1{
+            text-align: center;
+            text-decoration: underline;
+            font-size: 40pt;
+        }
+        .caja-uno{
+             margin:0 auto;
+             padding: 25px 20 px;
+             background-color: blanchedalmond;
+
+        }
+        .caja-dos {
+            text-decoration: double;
+            font-size: 25pt;
+        }
+    </style>
+</head>
+<body>
+    <h1> Título</h1>
+    <div class="contenedor-principal">
+    
+         <div class="caja-uno"><p>Caja de Prueba 1 //Agrega contenido </p></div>
+
+        <div class="caja-dos"><p> Caja de Prueba 2 // Agrega contenido</p> </div>   
+    </div>
+</body>
+</html>
